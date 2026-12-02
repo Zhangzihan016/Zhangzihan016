@@ -22,3 +22,6 @@
 <img width="1919" height="903" alt="螢幕擷取畫面 2026-11-11 151353" src="https://github.com/user-attachments/assets/62fdbc33-1656-4c62-9990-ebe5e3c43b14" />
 第七次作業
 <img width="1915" height="913" alt="螢幕擷取畫面 2026-11-25 155644" src="https://github.com/user-attachments/assets/a6267db0-cd6a-4c13-bc89-94f8ea25584b" />
+第八次作業
+<img width="1889" height="900" alt="螢幕擷取畫面 2026-12-02 144855" src="https://github.com/user-attachments/assets/1842023a-ffee-48da-a944-ca939824865e" />
+<img width="1919" height="899" alt="螢幕擷取畫面 2026-12-02 144200" src="https://github.com/user-attachments/assets/2cca6b6c-e4c0-4a16-80bb-cece74878f02" />
